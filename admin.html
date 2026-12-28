@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Careers admin · Anaira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0A0A;--g:#6B6B68;--line:#E6E6E4;--blue:#1D4DFF;--bg:#FAFAF8}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 Poppins,system-ui,sans-serif;color:var(--ink);background:#fff}
+.mono{font:500 10px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}
+header{display:flex;align-items:center;gap:16px;height:64px;padding:0 32px;background:#000;color:#fff}
+header b{font-weight:500}header .sp{flex:1}
+header button{background:none;border:1px solid rgba(255,255,255,.35);color:#fff;font:inherit;font-size:13px;padding:7px 12px;cursor:pointer}
+main{max-width:1240px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line);min-height:calc(100vh - 64px)}
+.tabs{display:flex;gap:28px;padding:0 32px;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:16px 0;font:inherit;font-weight:500;color:var(--g);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--blue);border-bottom-color:var(--blue)}
+.tabs b{font:500 9.5px/1 "IBM Plex Mono",monospace;margin-left:6px;padding:3px 5px;border:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;padding:20px 32px;border-bottom:1px solid var(--line);background:var(--bg)}
+.bar .sp{flex:1}
+label{display:flex;flex-direction:column;gap:6px}
+label>span{font:500 9.5px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}
+input,select,textarea{font:inherit;font-size:14px;padding:9px 10px;border:1px solid #DCDCD8;background:#fff;color:var(--ink);border-radius:0;outline:none;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--blue)}
+textarea{resize:vertical}
+.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border:1px solid var(--ink);background:#fff;color:var(--ink);font:inherit;font-weight:500;cursor:pointer;white-space:nowrap}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.d{border-color:#C62828;color:#C62828}
+.btn:disabled{opacity:.5;cursor:default}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);font:500 9.5px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--g);background:#fff}
+td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.r{cursor:pointer}tr.r:hover td{background:#F7F9FF}
+td small{display:block;color:var(--g);font-size:12.5px}
+.st{display:inline-block;font:500 9.5px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border:1px solid var(--line)}
+.st.open,.st.new{color:#fff;background:var(--blue);border-color:var(--blue)}
+.st.closed,.st.rejected{color:var(--g)}
+.ed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:24px 32px;border-bottom:1px solid var(--line);background:var(--bg)}
+.ed .w2{grid-column:span 2}.ed .w4{grid-column:1/-1}
+.ed .act{grid-column:1/-1;display:flex;gap:10px;align-items:center}
+.msg{font-size:13px;color:var(--g)}.msg.err{color:#C62828}
+.login{max-width:380px;margin:12vh auto;padding:32px;border:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.login h1{margin:0;font-size:24px;font-weight:500;letter-spacing:-.01em}
+.det td{background:#FCFCFB}.det dl{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;margin:0}.det dt{color:var(--g)}.det dd{margin:0;white-space:pre-wrap}
+.empty{padding:48px 32px;color:var(--g)}
+.warn{margin:20px 32px 0;padding:12px 14px;border:1px solid #F0C36D;background:#FFF8E6;font-size:13px}
+@media (max-width:800px){.ed{grid-template-columns:1fr 1fr}.ed .w2{grid-column:1/-1}th:nth-child(n+4),td:nth-child(n+4){display:none}header,.tabs,.bar,.ed{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<header><svg width="24" height="24" viewBox="0 -1 28 29.5" aria-label="Anaira"><defs><radialGradient id="lg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(26.6247 -1.22052) scale(30.3103 30.3103)"><stop stop-color="#46C6F0"/><stop offset="1" stop-color="#1200FF"/></radialGradient></defs><path fill="url(#lg)" d="M12.7834 13.0444L3.10052 22.7433C3.97756 23.8527 5.01145 24.8305 6.17128 25.6423L14.7859 17.0128C15.4133 16.3842 15.6251 15.4374 15.2874 14.6153C14.5294 12.7719 12.9379 11.4335 11.027 11.1667C10.7557 11.1289 10.7557 10.7007 11.027 10.6629C12.9242 10.3996 14.5077 9.07716 15.2713 7.25326C15.616 6.43004 15.4042 5.47744 14.7733 4.84657L9.93473 0C8.50698 0.469429 7.17769 1.15411 5.98465 2.0174L12.7753 8.81955H0.847263C0.365239 10.1488 0.0721318 11.5674 0 13.0444H12.7834Z"/><path fill="url(#lg)" d="M16.2764 -0.471596V5.30697C16.6782 8.11324 18.6075 10.3001 21.0428 10.6619C21.3199 10.7031 21.3199 11.1714 21.0428 11.2126C18.6063 11.5756 16.6782 13.7624 16.2764 16.5687V27.9999C17.7763 27.7205 19.196 27.2121 20.4944 26.5069V16.034L25.8814 21.4301C26.6805 20.1501 27.2839 18.7372 27.6537 17.2316L23.4712 13.0422H28.0556C27.9835 11.5653 27.6892 10.1455 27.2072 8.81738H23.4792L26.0016 6.29048C25.2665 5.06996 24.3563 3.96737 23.3064 3.01592L20.4955 5.83135V1.02142C19.1971 0.31613 17.7774 -0.192228 16.2775 -0.471596H16.2764Z"/></svg><b>Careers admin</b><span class="sp"></span><button id="out" hidden>Sign out</button></header>
+<main id="app"></main>
+<script>
+const $ = (s, r = document) => r.querySelector(s), app = $('#app');
+const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let KEY = sessionStorage.getItem('anairaAdmin') || '', JOBS = [], APPS = [], TAB = 'apps', STORE = true;
+async function api(path, opt = {}) {
+  const r = await fetch(path, { ...opt, headers: { authorization: 'Bearer ' + KEY, ...(opt.body && typeof opt.body === 'string' ? { 'content-type': 'application/json' } : {}), ...(opt.headers || {}) } });
+  const d = await r.json().catch(() => ({ ok: false, error: 'Unexpected reply (' + r.status + ').' }));
+  if (r.status === 401) { if (sessionStorage.getItem('anairaAdmin')) signOut(); throw new Error(d.error); }
+  if (!d.ok) throw new Error(d.error || 'Something went wrong.');
+  return d;
+}
+function signOut() { KEY = ''; sessionStorage.removeItem('anairaAdmin'); $('#out').hidden = true; login(); }
+$('#out').onclick = signOut;
+function login(err) {
+  app.innerHTML = '<form class="login"><span class="mono">Anaira · Careers</span><h1>Sign in</h1><label><span>Admin password</span><input type="password" name="k" autocomplete="current-password" required></label><button class="btn p">Sign in</button><p class="msg err">' + esc(err || '') + '</p></form>';
+  $('form', app).onsubmit = async e => { e.preventDefault(); KEY = e.target.k.value; try { await load(); sessionStorage.setItem('anairaAdmin', KEY); } catch (x) { login(x.message); } };
+}
+async function load() {
+  const [j, a] = await Promise.all([api('/api/jobs?all=1'), api('/api/applications')]);
+  JOBS = j.jobs; APPS = a.applications; STORE = j.store; $('#out').hidden = false; draw();
+}
+const fmt = d => d ? new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+function draw() {
+  app.innerHTML = '<div class="tabs" role="tablist"><button role="tab" data-t="apps" aria-selected="' + (TAB === 'apps') + '">Applications<b>' + APPS.length + '</b></button><button role="tab" data-t="jobs" aria-selected="' + (TAB === 'jobs') + '">Roles<b>' + JOBS.filter(j => j.status === 'open').length + ' open</b></button></div>' +
+    (STORE ? '' : '<p class="warn">Storage isn’t connected yet, so roles are read from the built-in list and applications can’t be saved. In Vercel, open this project › Storage › Create a Blob store and connect it, then redeploy.</p>') + '<div id="v"></div>';
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { TAB = b.dataset.t; draw(); });
+  TAB === 'apps' ? drawApps() : drawJobs();
+}
+const STS = ['new', 'reviewing', 'interview', 'offer', 'hired', 'rejected'];
+function drawApps() {
+  const v = $('#v'), roles = [...new Set(APPS.map(a => a.role))];
+  v.innerHTML = '<div class="bar"><label><span>Role</span><select id="fr"><option value="">All roles</option>' + roles.map(r => '<option>' + esc(r) + '</option>').join('') + '</select></label>' +
+    '<label><span>Status</span><select id="fs"><option value="">Any</option>' + STS.map(s => '<option>' + s + '</option>').join('') + '</select></label>' +
+    '<label style="flex:1;min-width:200px"><span>Search</span><input id="fq" placeholder="Name or email"></label><span class="sp"></span><button class="btn" id="csv">Export CSV</button><button class="btn" id="rf">Refresh</button></div><div id="tl"></div>';
+  const list = () => { const r = $('#fr').value, s = $('#fs').value, q = $('#fq').value.toLowerCase();
+    return APPS.filter(a => (!r || a.role === r) && (!s || a.status === s) && (!q || (a.name + ' ' + a.email).toLowerCase().includes(q))); };
+  const paint = () => { const L = list();
+    $('#tl').innerHTML = L.length ? '<table><thead><tr><th>Applied</th><th>Name</th><th>Role</th><th>Location</th><th>Status</th><th>CV</th></tr></thead><tbody>' + L.map(a =>
+      '<tr class="r" data-id="' + a.id + '"><td>' + fmt(a.createdAt) + '</td><td>' + esc(a.name) + '<small>' + esc(a.email) + '</small></td><td>' + esc(a.role) + '</td><td>' + esc(a.location || '—') + '</td>' +
+      '<td><select data-s="' + a.id + '">' + STS.map(s => '<option' + (s === a.status ? ' selected' : '') + '>' + s + '</option>').join('') + '</select></td><td>' + (a.cv ? '<button class="btn" data-cv="' + a.id + '">Download</button>' : '—') + '</td></tr>').join('') + '</tbody></table>' : '<p class="empty">No applications yet.</p>';
+    $('#tl').querySelectorAll('[data-s]').forEach(sel => { sel.onclick = e => e.stopPropagation(); sel.onchange = async () => { const a = APPS.find(x => x.id === sel.dataset.s); try { const d = await api('/api/applications?id=' + a.id, { method: 'PATCH', body: JSON.stringify({ status: sel.value }) }); Object.assign(a, d.application); } catch (x) { alert(x.message); } }; });
+    $('#tl').querySelectorAll('[data-cv]').forEach(b => b.onclick = async e => { e.stopPropagation(); const a = APPS.find(x => x.id === b.dataset.cv);
+      const r = await fetch('/api/applications?cv=' + a.id, { headers: { authorization: 'Bearer ' + KEY } }); if (!r.ok) return alert('The CV could not be downloaded.');
+      const u = URL.createObjectURL(await r.blob()), l = document.createElement('a'); l.href = u; l.download = a.cv.name; l.click(); setTimeout(() => URL.revokeObjectURL(u), 4000); });
+    $('#tl').querySelectorAll('tr.r').forEach(tr => tr.onclick = () => { const n = tr.nextElementSibling; if (n && n.classList.contains('det')) { n.remove(); return; } const a = APPS.find(x => x.id === tr.dataset.id);
+      tr.insertAdjacentHTML('afterend', '<tr class="det"><td colspan="6"><dl>' + [['Phone', a.phone], ['Link', a.link ? '<a href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.link) + '</a>' : ''], ['Their note', esc(a.note)], ['Emailed to inbox', a.emailed ? 'Yes' : 'No'], ['ID', a.id]].filter(x => x[1]).map(x => '<dt>' + x[0] + '</dt><dd>' + x[1] + '</dd>').join('') +
+        '<dt>Team notes</dt><dd><textarea rows="3" data-n="' + a.id + '">' + esc(a.notes || '') + '</textarea><div style="display:flex;gap:10px;margin-top:8px"><button class="btn" data-sn="' + a.id + '">Save notes</button><button class="btn d" data-del="' + a.id + '">Delete application</button></div></dd></dl></td></tr>');
+      const d = tr.nextElementSibling;
+      $('[data-sn]', d).onclick = async () => { try { const r = await api('/api/applications?id=' + a.id, { method: 'PATCH', body: JSON.stringify({ notes: $('[data-n]', d).value }) }); Object.assign(a, r.application); } catch (x) { alert(x.message); } };
+      $('[data-del]', d).onclick = async () => { if (!confirm('Delete ' + a.name + '’s application and CV for good?')) return; try { await api('/api/applications?id=' + a.id, { method: 'DELETE' }); APPS = APPS.filter(x => x !== a); draw(); } catch (x) { alert(x.message); } };
+    }); };
+  ['#fr', '#fs', '#fq'].forEach(s => $(s).oninput = paint); paint();
+  $('#rf').onclick = () => load().catch(x => alert(x.message));
+  $('#csv').onclick = () => { const cols = ['createdAt', 'name', 'email', 'phone', 'role', 'location', 'link', 'status', 'note', 'notes'];
+    const csv = [cols.join(',')].concat(list().map(a => cols.map(c => '"' + String(a[c] || '').replace(/"/g, '""') + '"').join(','))).join('\n');
+    const l = document.createElement('a'); l.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); l.download = 'anaira-applications.csv'; l.click(); };
+}
+function drawJobs(edit) {
+  const v = $('#v');
+  v.innerHTML = '<div class="bar"><span class="mono">' + JOBS.length + ' roles · ' + JOBS.filter(j => j.status === 'open').reduce((n, j) => n + j.openings, 0) + ' open positions</span><span class="sp"></span><button class="btn p" id="nj">New role</button></div><div id="ed"></div>' +
+    '<table><thead><tr><th>Role</th><th>Team</th><th>Location</th><th>Openings</th><th>Status</th><th>Posted</th></tr></thead><tbody>' + JOBS.map(j =>
+      '<tr class="r" data-j="' + esc(j.slug) + '"><td>' + esc(j.title) + '<small>/careers/' + esc(j.slug) + '</small></td><td>' + esc(j.team) + '</td><td>' + esc(j.locations.join(' · ')) + '</td><td>' + j.openings + '</td><td><span class="st ' + j.status + '">' + j.status + '</span></td><td>' + fmt(j.posted) + '</td></tr>').join('') + '</tbody></table>';
+  $('#nj').onclick = () => form({ status: 'draft', openings: 1, posted: new Date().toISOString().slice(0, 10), locations: [] });
+  v.querySelectorAll('[data-j]').forEach(tr => tr.onclick = () => form(JOBS.find(j => j.slug === tr.dataset.j)));
+  if (edit) form(edit);
+}
+function form(j) {
+  const ed = $('#ed'), L = a => (a || []).join('\n'), teams = [...new Set(JOBS.map(x => x.team).concat(['Engineering', 'Data Science & AI', 'Design', 'Quality', 'Delivery']))];
+  ed.innerHTML = '<form class="ed"><label class="w2"><span>Title</span><input name="title" required value="' + esc(j.title) + '"></label>' +
+    '<label><span>Team</span><input name="team" list="tm" value="' + esc(j.team) + '"><datalist id="tm">' + teams.map(t => '<option>' + esc(t) + '</option>').join('') + '</datalist></label>' +
+    '<label><span>Status</span><select name="status">' + ['open', 'draft', 'closed'].map(s => '<option' + (s === j.status ? ' selected' : '') + '>' + s + '</option>').join('') + '</select></label>' +
+    '<label class="w2"><span>Locations (comma separated)</span><input name="locations" value="' + esc((j.locations || []).join(', ')) + '"></label>' +
+    '<label><span>Experience</span><input name="experience" value="' + esc(j.experience) + '" placeholder="e.g. 3–5 yrs"></label><label><span>Openings</span><input name="openings" type="number" min="1" max="99" value="' + (j.openings || 1) + '"></label>' +
+    '<label><span>Posted</span><input name="posted" type="date" value="' + esc(j.posted) + '"></label><label class="w2"><span>Link (slug)</span><input name="slug" value="' + esc(j.slug || '') + '" placeholder="made from the title"></label>' +
+    '<label class="w4"><span>About the role</span><textarea name="about" rows="3">' + esc(j.about) + '</textarea></label>' +
+    '<label class="w4"><span>Responsibilities (one per line)</span><textarea name="responsibilities" rows="6">' + esc(L(j.responsibilities)) + '</textarea></label>' +
+    '<label class="w2"><span>Skills (one per line)</span><textarea name="skills" rows="6">' + esc(L(j.skills)) + '</textarea></label>' +
+    '<label class="w2"><span>Preferred (one per line)</span><textarea name="preferred" rows="6">' + esc(L(j.preferred)) + '</textarea></label>' +
+    '<div class="act"><button class="btn p">Save role</button><button type="button" class="btn" id="cx">Cancel</button>' + (j.slug ? '<button type="button" class="btn d" id="dj">Delete role</button>' : '') + '<span class="msg" id="m"></span></div></form>';
+  ed.scrollIntoView({ behavior: 'smooth' });
+  const f = $('form', ed);
+  $('#cx').onclick = () => { ed.innerHTML = ''; };
+  if ($('#dj')) $('#dj').onclick = async () => { if (!confirm('Delete “' + j.title + '” for good? Closing it keeps it in this list.')) return; try { await api('/api/jobs?slug=' + encodeURIComponent(j.slug), { method: 'DELETE' }); JOBS = JOBS.filter(x => x.slug !== j.slug); draw(); } catch (x) { $('#m').textContent = x.message; $('#m').className = 'msg err'; } };
+  f.onsubmit = async e => { e.preventDefault(); const d = Object.fromEntries(new FormData(f)); d.originalSlug = j.slug; ['responsibilities', 'skills', 'preferred'].forEach(k => d[k] = d[k].split('\n'));
+    $('#m').textContent = 'Saving…'; $('#m').className = 'msg';
+    try { const r = await api('/api/jobs', { method: 'POST', body: JSON.stringify(d) }); const i = JOBS.findIndex(x => x.slug === (j.slug || r.job.slug)); if (i >= 0) JOBS[i] = r.job; else JOBS.unshift(r.job); TAB = 'jobs'; draw(); }
+    catch (x) { $('#m').textContent = x.message; $('#m').className = 'msg err'; } };
+}
+KEY ? load().catch(x => login(x.message)) : login();
+</script>
+</body>
+</html>

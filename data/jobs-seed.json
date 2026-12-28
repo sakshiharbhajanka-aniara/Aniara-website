@@ -1,0 +1,310 @@
+[
+  {
+    "slug": "senior-lead-data-science",
+    "title": "Senior Lead — Data Science",
+    "team": "Data Science & AI",
+    "locations": ["Mumbai"],
+    "experience": "10–14 yrs",
+    "openings": 1,
+    "posted": "2026-07-28",
+    "status": "open",
+    "about": "A senior data science leader combining deep BFSI domain expertise with strong ML and analytics. Extensive experience in fraud, risk, underwriting, and decisioning models, applying AI agents and agentic workflows to how insurers decide.",
+    "responsibilities": [
+      "Lead the end-to-end lifecycle of ML and advanced analytics",
+      "Design, validate, and deploy predictive and prescriptive models for BFSI",
+      "Drive model monitoring, explainability, and governance",
+      "Design and enhance fraud detection and prevention models",
+      "Build agentic workflows combining LLMs, predictive models, rules engines, and enterprise data",
+      "Lead and mentor a team of data scientists and ML engineers",
+      "Contribute to Anaira’s AI and data science strategy"
+    ],
+    "skills": [
+      "10–14 yrs in Data Science, ML, or Advanced Analytics",
+      "Strong BFSI / Insurance / FinTech domain experience",
+      "Deploying ML models in production environments",
+      "Fraud, risk modeling, underwriting or claims analytics",
+      "Python + data science libraries (Pandas, Scikit-learn, XGBoost, TensorFlow, PyTorch)",
+      "SQL, large-scale data platforms, cloud, modern MLOps"
+    ],
+    "preferred": [
+      "GenAI, LLMs, RAG architectures, AI agents, agentic workflows",
+      "Decision engines, rules engines, enterprise workflow platforms",
+      "Leading teams and mentoring data scientists",
+      "Model governance and regulatory requirements within BFSI"
+    ]
+  },
+  {
+    "slug": "senior-backend-engineer-ai-java-python",
+    "title": "Senior Backend Engineer — AI (Java/Python)",
+    "team": "Engineering",
+    "locations": ["Bangalore", "Mumbai", "Pune"],
+    "experience": "Senior",
+    "openings": 2,
+    "posted": "2026-07-26",
+    "status": "open",
+    "about": "Build the backend of Anaira’s platform — the services, APIs, and workflows that carry risk decisions across the full lifecycle and integrate with AI agents and automation.",
+    "responsibilities": [
+      "Build backend services in Java",
+      "Develop microservices, APIs, and asynchronous workflows",
+      "Build systems that integrate with AI agents and automation workflows",
+      "Design scalable, secure, and observable backend platforms",
+      "Work closely with product, domain experts, and customers",
+      "Mentor engineers and contribute to architecture decisions"
+    ],
+    "skills": [
+      "Java Spring (Boot, Cloud, Data JPA) and microservices architecture",
+      "PostgreSQL, Apache Kafka, and polyglot persistence",
+      "Docker, Kubernetes, and API-first design",
+      "Security (JWT, OAuth2); testing (JUnit 5, Mockito, TestContainers)",
+      "Observability (Prometheus, Grafana, distributed tracing)"
+    ],
+    "preferred": [
+      "Neo4j, Elasticsearch, event sourcing, CQRS, Domain-Driven Design",
+      "Business process engines, workflow orchestration",
+      "Insurance domain knowledge (policies, claims, underwriting)",
+      "GitOps and CI/CD pipeline experience"
+    ]
+  },
+  {
+    "slug": "senior-backend-engineer-core-java",
+    "title": "Senior Backend Engineer — Core Java",
+    "team": "Engineering",
+    "locations": ["Bangalore", "Mumbai", "Pune"],
+    "experience": "Senior",
+    "openings": 2,
+    "posted": "2026-07-24",
+    "status": "open",
+    "about": "Build the backend of Anaira’s platform — the services, APIs, and workflows that carry risk decisions across the full lifecycle and integrate with AI agents and automation.",
+    "responsibilities": [
+      "Build backend services in Java",
+      "Develop microservices, APIs, and asynchronous workflows",
+      "Build systems that integrate with AI agents and automation workflows",
+      "Design scalable, secure, and observable backend platforms",
+      "Work closely with product, domain experts, and customers",
+      "Mentor engineers and contribute to architecture decisions"
+    ],
+    "skills": [
+      "Java Spring (Boot, Cloud, Data JPA) and microservices architecture",
+      "PostgreSQL, Apache Kafka, and polyglot persistence",
+      "Docker, Kubernetes, and API-first design",
+      "Security (JWT, OAuth2); testing (JUnit 5, Mockito, TestContainers)",
+      "Observability (Prometheus, Grafana, distributed tracing)"
+    ],
+    "preferred": [
+      "Neo4j, Elasticsearch, event sourcing, CQRS, Domain-Driven Design",
+      "Business process engines, workflow orchestration",
+      "Insurance domain knowledge (policies, claims, underwriting)",
+      "GitOps and CI/CD pipeline experience"
+    ]
+  },
+  {
+    "slug": "backend-engineer-core-java",
+    "title": "Backend Engineer — Core Java",
+    "team": "Engineering",
+    "locations": ["Bangalore", "Mumbai"],
+    "experience": "",
+    "openings": 3,
+    "posted": "2026-07-22",
+    "status": "open",
+    "about": "Build the backend of Anaira’s platform — the services, APIs, and workflows that carry risk decisions across the full lifecycle and integrate with AI agents and automation.",
+    "responsibilities": [
+      "Build backend services in Java",
+      "Develop microservices, APIs, and asynchronous workflows",
+      "Build systems that integrate with AI agents and automation workflows",
+      "Design scalable, secure, and observable backend platforms",
+      "Work closely with product, domain experts, and customers",
+      "Mentor engineers and contribute to architecture decisions"
+    ],
+    "skills": [
+      "Java Spring (Boot, Cloud, Data JPA) and microservices architecture",
+      "PostgreSQL, Apache Kafka, and polyglot persistence",
+      "Docker, Kubernetes, and API-first design",
+      "Security (JWT, OAuth2); testing (JUnit 5, Mockito, TestContainers)",
+      "Observability (Prometheus, Grafana, distributed tracing)"
+    ],
+    "preferred": [
+      "Neo4j, Elasticsearch, event sourcing, CQRS, Domain-Driven Design",
+      "Business process engines, workflow orchestration",
+      "Insurance domain knowledge (policies, claims, underwriting)",
+      "GitOps and CI/CD pipeline experience"
+    ]
+  },
+  {
+    "slug": "technical-lead-backend",
+    "title": "Technical Lead — Backend",
+    "team": "Engineering",
+    "locations": ["Mumbai"],
+    "experience": "Lead",
+    "openings": 1,
+    "posted": "2026-07-20",
+    "status": "open",
+    "about": "Own the technical architecture of Anaira’s backend — scalable services in Java/Spring Boot, distributed systems, and integrations with AI agents and enterprise cores. A hands-on lead who drives architecture and grows engineers.",
+    "responsibilities": [
+      "Design, develop, and maintain scalable backend services using Java and Spring Boot",
+      "Architect microservices, APIs, and event-driven/asynchronous workflows",
+      "Build backend platforms that integrate with AI agents, automation, and enterprise systems",
+      "Own architecture — scalability, security, reliability, observability, performance",
+      "Lead design and implementation of distributed systems and design reviews",
+      "Lead engineers through code reviews and hands-on problem solving",
+      "Contribute to technology roadmap and technical hiring"
+    ],
+    "skills": [
+      "Java Spring (Boot, Cloud, Data JPA) and microservices architecture",
+      "PostgreSQL, Apache Kafka, polyglot persistence",
+      "Docker, Kubernetes, API-first design",
+      "Security (JWT, OAuth2); testing (JUnit 5, Mockito, TestContainers)",
+      "Observability (Prometheus, Grafana, distributed tracing)"
+    ],
+    "preferred": [
+      "Neo4j, Elasticsearch, event sourcing, CQRS, DDD",
+      "Business process engines, workflow orchestration",
+      "Insurance domain knowledge (policies, claims, underwriting)",
+      "GitOps and CI/CD"
+    ]
+  },
+  {
+    "slug": "senior-frontend-engineer",
+    "title": "Senior Frontend Engineer",
+    "team": "Engineering",
+    "locations": ["Mumbai"],
+    "experience": "5–8 yrs",
+    "openings": 1,
+    "posted": "2026-07-18",
+    "status": "open",
+    "about": "Build next-generation web applications with efficient, reusable front-end systems, and mentor junior engineers, in a fast-paced product engineering setup.",
+    "responsibilities": [
+      "Build efficient, reusable front-end abstractions and systems",
+      "Design dynamic, compelling product experiences",
+      "Work closely with designers and back-end engineers on frontend solutions",
+      "Participate in design and code reviews; build robust apps and prototypes",
+      "Create POCs to design scalable systems; build reusable libraries",
+      "Mentor and guide junior frontend engineers"
+    ],
+    "skills": [
+      "4+ yrs building responsive web interfaces at scale (product engineering)",
+      "NextJS, HTML, CSS, JavaScript, TypeScript, React, Redux / Zustand",
+      "UI layouts, SASS, LESS, Bootstrap, CSS Grid",
+      "AWS (API Gateway, Lambda, S3, and others)",
+      "Strong visual design sense and engineering best practices"
+    ],
+    "preferred": []
+  },
+  {
+    "slug": "frontend-engineer",
+    "title": "Frontend Engineer",
+    "team": "Engineering",
+    "locations": ["Mumbai", "Bangalore"],
+    "experience": "2–4 yrs",
+    "openings": 2,
+    "posted": "2026-07-16",
+    "status": "open",
+    "about": "Build next-generation web applications with efficient, reusable front-end systems in a fast-paced, agile product engineering environment.",
+    "responsibilities": [
+      "Build efficient, reusable front-end abstractions and systems",
+      "Design dynamic, compelling product experiences",
+      "Work closely with designers and back-end engineers on frontend solutions",
+      "Participate in design and code reviews; build robust apps and prototypes",
+      "Create POCs to design scalable systems; build reusable libraries"
+    ],
+    "skills": [
+      "2+ yrs building responsive web interfaces at scale (product engineering)",
+      "NextJS, HTML, CSS, JavaScript, TypeScript, React, Redux / Zustand",
+      "UI layouts, SASS, LESS, Bootstrap, CSS Grid",
+      "AWS (API Gateway, Lambda, S3, and others)",
+      "Strong visual design sense and engineering best practices"
+    ],
+    "preferred": []
+  },
+  {
+    "slug": "senior-computer-vision-engineer",
+    "title": "Senior Computer Vision Engineer",
+    "team": "Engineering",
+    "locations": ["Bangalore", "Mumbai"],
+    "experience": "4–6 yrs",
+    "openings": 1,
+    "posted": "2026-07-14",
+    "status": "open",
+    "about": "Design, develop, and deploy state-of-the-art vision and AI systems for real-world applications — deep expertise in computer vision, ML, and software engineering at production scale.",
+    "responsibilities": [
+      "Architect and develop computer vision and video analytics solutions",
+      "Build and optimize models for detection, segmentation, tracking, OCR, pose estimation, anomaly detection",
+      "Deploy AI models to cloud, edge, and embedded platforms",
+      "Lead technical design and code reviews",
+      "Optimize models and inference pipelines for latency, throughput, and memory",
+      "Design solutions that handle real-world edge cases reliably at scale"
+    ],
+    "skills": [
+      "5+ yrs in Computer Vision, ML, or AI Engineering",
+      "Expert-level Python, PyTorch, OpenCV, deep learning",
+      "Object detection, segmentation, multi-object tracking, video analytics, camera geometry",
+      "Deploying and maintaining production-grade CV systems",
+      "Vision Transformers (ViTs), multimodal / Vision-Language Models"
+    ],
+    "preferred": [
+      "Docker, MLOps, ONNX, TensorRT, NVIDIA GPUs",
+      "AWS / Azure / GCP; browser-based deployment",
+      "Quantization; GPU profiling and performance optimization"
+    ]
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "team": "Data Science & AI",
+    "locations": ["Mumbai"],
+    "experience": "3–5 yrs",
+    "openings": 2,
+    "posted": "2026-07-12",
+    "status": "open",
+    "about": "A Data Scientist combining BFSI domain expertise with strong ML and analytics — fraud, risk, underwriting, and decisioning models — excited about AI agents and agentic workflows for insurer decisions.",
+    "responsibilities": [
+      "Design, validate, and deploy predictive and prescriptive models for BFSI",
+      "Build scalable data science solutions on structured and unstructured data",
+      "Model monitoring, performance tracking, explainability, governance",
+      "Design and enhance fraud detection and prevention models",
+      "Build risk scoring, propensity, anomaly detection, behavioral models",
+      "Build agentic workflows combining LLMs, predictive models, rules engines"
+    ],
+    "skills": [
+      "3–5 yrs in Data Science, ML, or Advanced Analytics",
+      "Strong BFSI / Insurance / FinTech experience",
+      "Deploying ML models in production",
+      "Python + data science libraries (Pandas, Scikit-learn, XGBoost, TensorFlow, PyTorch)",
+      "SQL, large-scale data platforms, cloud, MLOps"
+    ],
+    "preferred": [
+      "GenAI, LLMs, RAG, AI agents, agentic workflows",
+      "Decision engines, rules engines, enterprise workflow platforms",
+      "Model governance and BFSI regulatory requirements"
+    ]
+  },
+  {
+    "slug": "technical-project-delivery-manager",
+    "title": "Technical Project Delivery Manager",
+    "team": "Delivery",
+    "locations": ["Mumbai"],
+    "experience": "10+ yrs",
+    "openings": 1,
+    "posted": "2026-07-08",
+    "status": "open",
+    "about": "The primary technical delivery partner for enterprise customers — client-facing, driving implementation, adoption, and delivery of Anaira’s AI solutions across the engagement lifecycle.",
+    "responsibilities": [
+      "Primary technical point of contact for enterprise customers",
+      "Build trusted relationships with customer executives and technical teams",
+      "Translate customer goals into actionable delivery plans",
+      "Ensure readiness for deployments, integrations, data onboarding, UAT, rollouts",
+      "Facilitate workshops, architecture reviews, and implementation planning",
+      "Track milestones, identify risks, and resolve blockers",
+      "Manage multiple enterprise engagements simultaneously"
+    ],
+    "skills": [
+      "Strong BFSI processes, enterprise integrations, and compliance",
+      "Working directly with banking / financial services clients",
+      "SDLC, Agile, enterprise software delivery",
+      "SaaS, Cloud, AI/ML, or GenAI implementations",
+      "REST APIs, microservices, cloud (AWS/Azure/GCP), PostgreSQL",
+      "CI/CD, DevOps, Docker, Kubernetes, enterprise security",
+      "Jira, Confluence, or Azure DevOps"
+    ],
+    "preferred": []
+  }
+]
