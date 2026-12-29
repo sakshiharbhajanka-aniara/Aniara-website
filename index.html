@@ -5934,6 +5934,11 @@ body.is-page>.sfx,body.is-page>.dcv-sw{display:none!important}
 .z-mc-c blockquote{margin:0;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:16px;color:#FFFFFF;border-left:1px solid rgba(255,255,255,.12)}
 .z-mc-c blockquote small{font:500 10px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--blue,#7C9BFF)}
 .z-mc-c blockquote p{margin:0;font-size:19px;line-height:1.45;font-style:italic;color:rgba(255,255,255,.88)}
+#pg .z-mc-fig{background:#0A0A0A;height:100%}
+#pg .z-mc-n{position:static;padding:12px 14px 14px;background:none;text-align:left;color:#FFFFFF}
+#pg .z-mc-n b{font-size:14px;line-height:1.3}
+#pg .z-mc-n span{display:block;margin-top:2px;padding:0;border:0;font:400 12.5px/1.4 Poppins,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:rgba(255,255,255,.6)}
+#pg .z-mc-c:hover .z-mc-n span{background:none;border:0;color:rgba(255,255,255,.6)}
 /* values & culture */
 .z-vc-st{position:relative;margin:56px auto 0;max-width:1060px;height:360px;background:#0A0A0A radial-gradient(circle,rgba(255,255,255,.1) .8px,transparent 1.1px) 0 0/14px 14px;overflow:hidden;text-align:left}
 .z-vc-s{position:absolute;left:56px;right:300px;top:50%;transform:translateY(-40%);opacity:0;transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1)}
@@ -7235,7 +7240,9 @@ section.ld-pin>.z-ipc{position:sticky}
 /* 29 Dec · "Work with us" uses the homepage hero's mesh, on light, rising under the buttons */
 .z-ab-wm{position:absolute;inset:0;pointer-events:none}
 .z-ab-wm canvas{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(180deg,transparent 0,rgba(10,10,10,.35) 30%,#0A0A0A 60%),linear-gradient(90deg,transparent 0,#0A0A0A 12%,#0A0A0A 88%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(180deg,transparent 0,rgba(10,10,10,.35) 30%,#0A0A0A 60%) intersect,linear-gradient(90deg,transparent 0,#0A0A0A 12%,#0A0A0A 88%,transparent 100%)}
-.z-ab-work .z-ipc.z-pad{padding-top:96px;padding-bottom:200px}
+.z-ab-work .z-ipc.z-pad{padding-top:96px;padding-bottom:96px}
+/* 29 Dec · "Work with us" on plain white, no background */
+.z-ab-work .z-ab-wm,.z-ab-work .z-ab-wg{display:none!important}
 
 /* 29 Dec · contact addresses in full, stacked like the reference: pin, office name, address lines, map link */
 .z-ct2-of{display:block!important;margin-top:36px;border-top:1px solid #E6E6E4}
@@ -7247,6 +7254,130 @@ section.ld-pin>.z-ipc{position:sticky}
 .z-ct2-of a.z-ct2-ad:hover b{color:#1D4DFF}
 .z-ct2-of .z-ct2-ad>.z-ct2-ic{width:20px;height:20px;margin-top:2px}
 .z-ct2-card .z-ct2-ad[data-todo] span{font-family:inherit!important;font-size:15px!important;letter-spacing:0!important;text-transform:none!important;font-style:italic;color:#8A8A86!important}
+
+/* 29 Dec · Team header: the four founders as flip cards (front: photo, name, role · back: before Anaira, focus, LinkedIn) */
+.z-tm-fl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px;border-top:1px solid #E6E6E4;text-align:left}
+.z-fl-c{position:relative;height:460px;perspective:1800px;border-left:1px solid #E6E6E4}
+.z-fl-c:first-child{border-left:0}
+.z-fl-in{position:relative;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.z-fl-c.z-on .z-fl-in{transform:rotateY(180deg)}
+@media (hover:hover){.z-fl-c:hover .z-fl-in{transform:rotateY(180deg)}}
+.z-fl-f,.z-fl-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#FFFFFF}
+.z-fl-f{display:flex;flex-direction:column;width:100%;padding:0;border:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.z-fl-f:focus-visible,.z-fl-x:focus-visible,.z-fl-ln:focus-visible{outline:2px solid #1D4DFF;outline-offset:-2px}
+.z-fl-ph{position:relative;display:block;flex:1;min-height:0;overflow:hidden;background:#F6F6F4;border-bottom:1px solid #E6E6E4}
+.z-fl-ph .z-pt{position:absolute;inset:0;width:100%;height:100%;border:0;background-color:transparent}
+.z-fl-ph .z-pt span{display:none}
+.z-fl-ph small{position:absolute;left:29px;bottom:14px;padding:5px 7px;background:#FFFFFF;border:1px solid #E6E6E4;font:500 9px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#8A8A86}
+.z-fl-nm{display:flex;flex-direction:column;gap:6px;padding:20px 29px 24px}
+.z-fl-nm b,.z-fl-hd b{font-size:20px;line-height:1.2;font-weight:500;letter-spacing:-.02em;color:#0A0A0A}
+.z-fl-nm>span,.z-fl-hd span{font:500 10px/1.3 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8A8A86}
+.z-fl-hint{position:absolute;top:16px;right:16px;display:inline-flex;align-items:center;gap:6px;padding:6px 9px;background:#FFFFFF;border:1px solid #E6E6E4;font:500 9px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#4D4D4D;transition:color .25s,border-color .25s}
+.z-fl-c:hover .z-fl-hint,.z-fl-f:focus-visible .z-fl-hint{color:#1D4DFF;border-color:#1D4DFF}
+.z-fl-b{transform:rotateY(180deg);display:flex;flex-direction:column;padding:28px 29px 0;background:#F6F6F4;visibility:hidden;transition:visibility 0s .35s}
+.z-fl-c.z-on .z-fl-b{visibility:visible;transition-delay:0s}
+@media (hover:hover){.z-fl-c:hover .z-fl-b{visibility:visible;transition-delay:0s}}
+.z-fl-c.z-on .z-fl-f{visibility:hidden;transition:visibility 0s .35s}
+.z-fl-hd{display:flex;flex-direction:column;gap:6px;padding-bottom:22px;border-bottom:1px solid #E6E6E4}
+.z-fl-k{display:block;margin-top:22px;font:500 9px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#1D4DFF}
+.z-fl-li{list-style:none;margin:10px 0 0;padding:0}
+.z-fl-li li{padding:8px 0;border-bottom:1px solid #E6E6E4;font-size:15px;line-height:1.3;color:#0A0A0A}
+.z-fl-fo{margin:10px 0 0;font-size:15px;line-height:1.45;color:#4D4D4D}
+.z-fl-ft{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:auto -29px 0;padding:0 16px 0 29px;height:56px;border-top:1px solid #E6E6E4;background:#FFFFFF}
+.z-fl-ln{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#0A0A0A;text-decoration:none}
+.z-fl-ln em{font:500 9px/1 "IBM Plex Mono",monospace;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#8A8A86;margin-left:2px}
+.z-fl-ln:not([aria-disabled="true"]):hover{color:#1D4DFF}
+.z-fl-ln[aria-disabled="true"]{cursor:default}
+.z-fl-x{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;background:#FFFFFF;border:1px solid #E6E6E4;font:500 9px/1 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#4D4D4D;cursor:pointer}
+.z-fl-x:hover{color:#1D4DFF;border-color:#1D4DFF}
+.z-fl-c:not(.z-on) .z-fl-x{display:none}
+@media (max-width:1040px){.z-tm-fl{grid-template-columns:repeat(2,minmax(0,1fr))}.z-fl-c:nth-child(3){border-left:0}.z-fl-c:nth-child(n+3){border-top:1px solid #E6E6E4}.z-fl-ph small,.z-fl-nm{padding-left:20px}.z-fl-ph small{left:20px}.z-fl-b{padding:24px 20px 0}.z-fl-ft{margin:auto -20px 0;padding:0 12px 0 20px}}
+@media (max-width:560px){.z-tm-fl{grid-template-columns:minmax(0,1fr);margin-top:36px}.z-fl-c{height:420px;border-left:0}.z-fl-c+.z-fl-c{border-top:1px solid #E6E6E4}}
+@media (prefers-reduced-motion:reduce){.z-fl-in{transition:none;transform:none!important}.z-fl-b{transform:none;opacity:0;transition:opacity .2s,visibility 0s .2s}.z-fl-c.z-on .z-fl-b{opacity:1}}
+@media (prefers-reduced-motion:reduce) and (hover:hover){.z-fl-c:hover .z-fl-b{opacity:1}}
+/* 29 Dec · founders' cards in mixed sizes on desktop, bottoms aligned, tops stepped */
+@media (min-width:1041px){
+.z-tm-fl{grid-template-columns:minmax(0,1.2fr) minmax(0,.85fr) minmax(0,1.05fr) minmax(0,.9fr);align-items:end;border-top:0}
+.z-fl-c{border-top:1px solid #E6E6E4}
+.z-fl-c:nth-child(1){height:520px}.z-fl-c:nth-child(2){height:440px}.z-fl-c:nth-child(3){height:485px}.z-fl-c:nth-child(4){height:455px}
+}
+
+
+/* 29 Dec · founder photos */
+.z-pt.z-pt-img{background:#E6E6E4;overflow:hidden}
+.z-pt.z-pt-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.z-fl-ph .z-pt.z-pt-img img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.z-fl-c:hover .z-fl-ph .z-pt-img img{transform:scale(1.03)}}
+.z-ld-pic.z-ld-img{background:#E6E6E4;overflow:hidden}
+.z-ld-pic.z-ld-img::before,.z-ld-pic.z-ld-img::after{display:none}
+.z-ld-pic.z-ld-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+
+
+/* 29 Dec · Meet the team › Leadership: everyone fits, no orphan. CEO card is a full-width row (photo | quote), then the other three in one even row */
+.z-mc-g[data-d="lead"] .z-mc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.z-mc-g[data-d="lead"] .z-mc-c.z-w{grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.z-mc-g[data-d="lead"] .z-mc-c.z-w blockquote{border-top:0!important;border-left:1px solid #E6E6E4!important;padding:40px 48px;justify-content:center}
+.z-mc-g[data-d="lead"] .z-mc-c.z-w blockquote p{font-size:22px;line-height:1.45;max-width:30ch}
+@media (max-width:640px){
+ .z-mc-g[data-d="lead"] .z-mc-grid{gap:8px}
+ .z-mc-g[data-d="lead"] .z-mc-c.z-w{grid-template-columns:1fr}
+ .z-mc-g[data-d="lead"] .z-mc-c.z-w .z-mc-ph{aspect-ratio:4/3}
+ .z-mc-g[data-d="lead"] .z-mc-c.z-w blockquote{padding:18px;border-left:0!important;border-top:1px solid #E6E6E4!important}
+ .z-mc-g[data-d="lead"] .z-mc-c.z-w blockquote p{font-size:14px}
+ .z-mc-g[data-d="lead"] .z-mc-c:not(.z-w) .z-mc-n{padding:28px 6px 8px}
+ .z-mc-g[data-d="lead"] .z-mc-c:not(.z-w) .z-mc-n b{font-size:12px;line-height:1.25}
+ .z-mc-g[data-d="lead"] .z-mc-c:not(.z-w) .z-mc-n span{display:none}
+}
+
+
+/* 29 Dec · Team photos: real photos, one row (wide offsite + two) */
+.z-cl.z-cl-p{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);grid-auto-rows:360px}
+.z-cl.z-cl-p .z-cl-t:nth-child(n){grid-column:auto}
+.z-cl-p .z-cl-t{background:#E6E6E4}
+.z-cl-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.z-cl-p .z-cl-t:hover .z-cl-img{transform:scale(1.03)}}
+.z-cl-p .z-cl-t figcaption{z-index:1;top:auto;bottom:12px}
+@media (max-width:1040px){.z-cl.z-cl-p{grid-template-columns:1fr 1fr;grid-auto-rows:280px}.z-cl.z-cl-p .z-cl-t:first-child{grid-column:1/-1}}
+@media (max-width:640px){.z-cl.z-cl-p{grid-template-columns:1fr;grid-auto-rows:240px}.z-cl.z-cl-p .z-cl-t:first-child{grid-column:auto}}
+
+
+/* 29 Dec · Meet the team: engineering has five, so one row of five on desktop */
+@media (min-width:1041px){.z-mc-g[data-d="eng"] .z-mc-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.z-mc-ph .z-pt.z-pt-img img{object-position:50% 22%}
+
+
+/* 29 Dec · Team header: a lineup of team members, cut out and overlapping, standing on the band line (ref: Ctruh team header) */
+.z-tm-line{display:flex;justify-content:center;align-items:flex-end;margin-top:48px;padding:0 8px;overflow:hidden}
+.z-tm-lp{position:relative;flex:0 1 236px;min-width:0;margin:0 -26px;outline:0;animation:tmRise .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * .07s)}
+.z-tm-lp.z-big{flex-basis:292px}
+.z-tm-lp img{display:block;width:100%;height:auto;filter:saturate(.96);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.z-tm-lp figcaption{position:absolute;left:50%;bottom:18px;transform:translate(-50%,6px);display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 12px;background:#0A0A0A;border:1px solid rgba(255,255,255,.22);color:#FFFFFF;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.z-tm-lp figcaption b{font-size:13px;font-weight:500}
+.z-tm-lp figcaption span{font:500 9px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.z-tm-lp:focus-visible{z-index:20!important}
+.z-tm-lp:focus-visible figcaption{opacity:1;transform:translate(-50%,0)}
+@keyframes tmRise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@media (max-width:1040px){.z-tm-lp{margin:0 -18px}}
+@media (max-width:640px){.z-tm-line{margin-top:32px;padding:0}.z-tm-lp{margin:0 -14px}.z-tm-lp:nth-child(1),.z-tm-lp:nth-child(7){display:none}.z-tm-lp figcaption{display:none}}
+@media (prefers-reduced-motion:reduce){.z-tm-lp{animation:none}.z-tm-lp img{transition:none}}
+
+/* 29 Dec · Meet the team cards: cut-out people on a dark photo panel (ref: Ctruh team cards); the name stays below the photo as edited in-page. Square corners kept. */
+@media (min-width:1041px){.z-mc-grid,.z-mc-g[data-d="eng"] .z-mc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.z-mc-c:has(.z-mc-fig){border-color:#0A0A0A;background:#0A0A0A}
+.z-mc-g[data-d="lead"] .z-mc-c.z-w{background:#FFFFFF!important;border-color:#E6E6E4}
+#pg .z-mc-ph{aspect-ratio:4/5;background:#0A0A0A radial-gradient(120% 70% at 50% 100%,rgba(29,77,255,.18),transparent 62%)!important}
+.z-mc-img{position:absolute;left:50%;bottom:0;height:88%;width:auto;max-width:none;transform:translateX(-50%);transform-origin:50% 100%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.z-mc-c:hover .z-mc-img{transform:translateX(-50%) scale(1.03)}}
+.z-mc-c:has(.z-mc-fig){transition:border-color .3s}
+.z-mc-c:hover:has(.z-mc-fig){border-color:#7C9BFF}
+#pg .z-mc-n b{font-size:17px}
+#pg .z-mc-fig .z-mc-n{background:#0A0A0A!important;color:#FFFFFF!important}
+#pg .z-mc-fig .z-mc-n span{color:rgba(255,255,255,.6)!important;background:none!important;border:0!important}
+#pg .z-mc-ph:not(.z-mc-cut) .z-pt{background:transparent radial-gradient(circle,rgba(255,255,255,.07) .8px,transparent 1px) 0 0/8px 8px!important}
+#pg .z-mc-ph:not(.z-mc-cut) .z-pt-h{background:radial-gradient(circle,rgba(255,255,255,.5) 1.1px,transparent 1.4px) 0 0/7px 7px!important}
+#pg .z-mc-ph:not(.z-mc-cut) .z-pt-b{background:radial-gradient(circle,rgba(255,255,255,.34) 1.1px,transparent 1.4px) 0 0/7px 7px!important}
+@media (max-width:640px){#pg .z-mc-n{padding:8px 8px 10px}#pg .z-mc-n b{font-size:13px}#pg .z-mc-n span{font-size:11px}}
+
 /* 28 Dec · Careers: real roles, filters, role pages and an apply form (joined rows rail to rail, mono labels, one blue) */
 .z-cj{margin-top:40px}
 .z-cj-ic{width:16px;height:16px;flex:none}
@@ -7548,7 +7679,7 @@ section.ld-pin>.z-ipc{position:sticky}
   const LINES = [['group','Group'],['health','Health'],['motor','Motor'],['commercial','Commercial']];
   const JOBS = [['quoting','Quoting and pricing'],['documents','Reading documents'],['underwriting','Underwriting decisions'],['claims','Claims decisions'],['enrolment','Enrolment'],['preinspection','Pre-inspection']];
   const LEGAL = { privacy: 'Privacy', terms: 'Terms', security: 'Security & compliance' };
-  const Z = new Set(["ab-acc", "ab-ar", "ab-b", "ab-b2", "ab-b3", "ab-b4", "ab-b6", "ab-b7", "ab-b8", "ab-b9", "ab-bc", "ab-bd", "ab-bgp", "ab-bgx", "ab-bi", "ab-big", "ab-bk", "ab-bl", "ab-bt", "ab-bv", "ab-bx", "ab-card", "ab-g0", "ab-g1", "ab-h1", "ab-h2", "ab-hero", "ab-k", "ab-lead", "ab-m1", "ab-m2", "ab-m3", "ab-ma", "ab-mark", "ab-mb", "ab-mc", "ab-mcs", "ab-mh", "ab-mh2", "ab-mi", "ab-mk", "ab-mksvg", "ab-ml", "ab-mr", "ab-ms", "ab-mv1", "ab-mv2", "ab-mv3", "ab-mx", "ab-note", "ab-o", "ab-oc", "ab-p", "ab-pane", "ab-panes", "ab-rays", "ab-sc", "ab-sol", "ab-st", "ab-stg", "ab-sw", "ab-v1", "ab-v2", "ab-v3", "ab-v4", "ab-vd", "ab-vk", "ab-vtx", "ab-vx", "ab-vz", "ab-wg", "ab-wm", "ab-work", "ab-wt", "acc", "acc-b", "art", "badges", "big", "c", "card", "cell", "cj", "cj-ap", "cj-aph", "cj-ar", "cj-as", "cj-b", "cj-bk", "cj-c", "cj-ce", "cj-cf", "cj-ck", "cj-cta", "cj-d", "cj-f", "cj-fl", "cj-fr", "cj-fx", "cj-g", "cj-go", "cj-h", "cj-h1", "cj-hero", "cj-hp", "cj-ic", "cj-l", "cj-lead", "cj-m", "cj-n", "cj-nf", "cj-none", "cj-ph", "cj-q", "cj-r", "cj-sel", "cj-st", "cj-t", "cj-up", "cj-x", "cl", "cl-ph", "cl-t", "cr", "cr-a", "cr-f", "cr-ok", "cr-s", "ct-rows", "ct2", "ct2-ad", "ct2-card", "ct2-ck", "ct2-cl", "ct2-dc", "ct2-dl", "ct2-f", "ct2-fh", "ct2-fl", "ct2-fl'", "ct2-form", "ct2-g", "ct2-go", "ct2-h1", "ct2-ic", "ct2-in", "ct2-k", "ct2-l", "ct2-lob", "ct2-more", "ct2-o", "ct2-of", "ct2-ph", "ct2-ph0", "ct2-pq", "ct2-so", "ct2-st", "ct2-sub", "ct2-tp", "ct2-why", "cv", "d", "dk", "f", "fchips", "feat", "fl", "form", "g2", "g4", "hb", "hl", "hr", "ht", "ic", "in", "ip-btn", "ip-btns", "ip-chip", "ip-crumb", "ip-lk", "ipc", "ips", "ld", "ld-b", "ld-bg", "ld-nm", "ld-p", "ld-ph", "ld-pic", "ld-tabs", "lg", "logos", "lst", "mc", "mc-c", "mc-g", "mc-grid", "mc-hd", "mc-join", "mc-n", "mc-nav", "mc-ph", "media", "mid", "mv", "mx-560", "mx-640", "mx-760", "off", "on", "op", "op-c", "op-f", "op-g", "op-grid", "op-j", "op-none", "op-q", "op-t", "p", "pad", "pd-acc", "pd-am", "pd-b", "pd-c", "pd-f", "pd-flow", "pd-g", "pd-h", "pd-h1", "pd-h2", "pd-hero", "pd-in", "pd-iso", "pd-l", "pd-lead", "pd-ln", "pd-mk", "pd-node", "pd-o", "pd-oc", "pd-ocl", "pd-ocm", "pd-ok", "pd-out", "pd-ox", "pd-pm", "pd-rec", "pd-rows", "pd-scan", "pd-sp", "pd-st", "pd-sub", "pd-tb", "pd-v", "pd-wh", "pd-win", "pd-xt", "pd-xv", "ph", "ph-h", "pl", "pn-c", "pn-g", "pn-gi", "pn-hero", "pn-ic", "pn-mk", "pn-orb", "pn-r", "pn-tag", "pn-w", "pn-wc", "pp", "pp-c", "pp-f", "pp-go", "pp-hd", "pp-l", "pp-ph", "pp-r", "pp-x", "pp-you", "ppt", "pt", "pt-b", "pt-h", "pw-p", "pw-t", "pw-tabs", "pw-v", "r1", "r2", "r3", "r4", "rb", "rb-c", "rb-h", "rb-rail", "rb-y", "rg-hd", "rg-p", "rg-t", "roles", "rows", "sc-d", "sc-dw", "sc-l", "sc-pz", "sc-q", "sc-qi", "sc-s", "sc-sr", "sc-ss", "sc-svg", "sc-vp", "sk", "sk-g", "sl-a", "sl-bl", "sl-c", "sl-cta", "sl-cv", "sl-foot", "sl-g2", "sl-hc", "sl-ic", "sl-ico", "sl-il", "sl-int", "sl-n", "sl-no", "sl-nums", "sl-nv", "sl-r", "sl-rows", "sl-rv", "sl-sub", "sl-t", "sl-tabs", "sl-ts", "sl-v", "sq", "stat", "ta", "tabs", "tb-c", "tb-d", "tb-eng", "tb-ins", "tb-k", "tb-ln", "tb-p", "tb-s", "tb-tbl", "tb-you", "tch", "team", "tg-cell", "tg-foot", "tg-grid", "tg-h1", "tg-hero", "tg-hire", "tg-mark", "tg-mk", "tg-n", "tg-pill", "tg-sub", "tg-you", "tl", "tl-c", "tl-y", "tm-h", "tm-h1", "tm-p", "tm-row", "tm-sub", "toc", "tv", "tv-aw", "tv-cv", "tv-ld", "tv-lk", "tv-logo", "tv-mod", "tv-num", "tv-ok", "v", "vc-mk", "vc-n", "vc-s", "vc-sc", "vc-sp", "vc-st", "vc-tb", "vc-v", "vz-br", "vz-cap", "vz-case", "vz-desk", "vz-one", "vz-two", "vz-val", "w", "wd", "win", "win-b", "win-c", "xb", "xc", "xh", "xn", "xt", "xt2"]);
+  const Z = new Set(["ab-acc", "ab-ar", "ab-b", "ab-b2", "ab-b3", "ab-b4", "ab-b6", "ab-b7", "ab-b8", "ab-b9", "ab-bc", "ab-bd", "ab-bgp", "ab-bgx", "ab-bi", "ab-big", "ab-bk", "ab-bl", "ab-bt", "ab-bv", "ab-bx", "ab-card", "ab-g0", "ab-g1", "ab-h1", "ab-h2", "ab-hero", "ab-k", "ab-lead", "ab-m1", "ab-m2", "ab-m3", "ab-ma", "ab-mark", "ab-mb", "ab-mc", "ab-mcs", "ab-mh", "ab-mh2", "ab-mi", "ab-mk", "ab-mksvg", "ab-ml", "ab-mr", "ab-ms", "ab-mv1", "ab-mv2", "ab-mv3", "ab-mx", "ab-note", "ab-o", "ab-oc", "ab-p", "ab-pane", "ab-panes", "ab-rays", "ab-sc", "ab-sol", "ab-st", "ab-stg", "ab-sw", "ab-v1", "ab-v2", "ab-v3", "ab-v4", "ab-vd", "ab-vk", "ab-vtx", "ab-vx", "ab-vz", "ab-wg", "ab-wm", "ab-work", "ab-wt", "acc", "acc-b", "art", "badges", "big", "c", "card", "cell", "cj", "cj-ap", "cj-aph", "cj-ar", "cj-as", "cj-b", "cj-bk", "cj-c", "cj-ce", "cj-cf", "cj-ck", "cj-cta", "cj-d", "cj-f", "cj-fl", "cj-fr", "cj-fx", "cj-g", "cj-go", "cj-h", "cj-h1", "cj-hero", "cj-hp", "cj-ic", "cj-l", "cj-lead", "cj-m", "cj-n", "cj-nf", "cj-none", "cj-ph", "cj-q", "cj-r", "cj-sel", "cj-st", "cj-t", "cj-up", "cj-x", "cl", "cl-img", "cl-p", "cl-ph", "cl-t", "cr", "cr-a", "cr-f", "cr-ok", "cr-s", "ct-rows", "ct2", "ct2-ad", "ct2-card", "ct2-ck", "ct2-cl", "ct2-dc", "ct2-dl", "ct2-f", "ct2-fh", "ct2-fl", "ct2-fl'", "ct2-form", "ct2-g", "ct2-go", "ct2-h1", "ct2-ic", "ct2-in", "ct2-k", "ct2-l", "ct2-lob", "ct2-more", "ct2-o", "ct2-of", "ct2-ph", "ct2-ph0", "ct2-pq", "ct2-so", "ct2-st", "ct2-sub", "ct2-tp", "ct2-why", "cv", "d", "dk", "f", "fchips", "feat", "fl", "fl-b", "fl-c", "fl-f", "fl-fo", "fl-ft", "fl-hd", "fl-hint", "fl-in", "fl-k", "fl-li", "fl-ln", "fl-nm", "fl-ph", "fl-x", "form", "g2", "g4", "hb", "hl", "hr", "ht", "ic", "in", "ip-btn", "ip-btns", "ip-chip", "ip-crumb", "ip-lk", "ipc", "ips", "ld", "ld-b", "ld-bg", "ld-img", "ld-nm", "ld-p", "ld-ph", "ld-pic", "ld-tabs", "lg", "logos", "lst", "mc", "mc-c", "mc-cut", "mc-fig", "mc-g", "mc-grid", "mc-hd", "mc-img", "mc-join", "mc-n", "mc-nav", "mc-ph", "media", "mid", "mv", "mx-560", "mx-640", "mx-760", "off", "on", "op", "op-c", "op-f", "op-g", "op-grid", "op-j", "op-none", "op-q", "op-t", "p", "pad", "pd-acc", "pd-am", "pd-b", "pd-c", "pd-f", "pd-flow", "pd-g", "pd-h", "pd-h1", "pd-h2", "pd-hero", "pd-in", "pd-iso", "pd-l", "pd-lead", "pd-ln", "pd-mk", "pd-node", "pd-o", "pd-oc", "pd-ocl", "pd-ocm", "pd-ok", "pd-out", "pd-ox", "pd-pm", "pd-rec", "pd-rows", "pd-scan", "pd-sp", "pd-st", "pd-sub", "pd-tb", "pd-v", "pd-wh", "pd-win", "pd-xt", "pd-xv", "ph", "ph-h", "pl", "pn-c", "pn-g", "pn-gi", "pn-hero", "pn-ic", "pn-mk", "pn-orb", "pn-r", "pn-tag", "pn-w", "pn-wc", "pp", "pp-c", "pp-f", "pp-go", "pp-hd", "pp-l", "pp-ph", "pp-r", "pp-x", "pp-you", "ppt", "pt", "pt-b", "pt-h", "pt-img", "pw-p", "pw-t", "pw-tabs", "pw-v", "r1", "r2", "r3", "r4", "rb", "rb-c", "rb-h", "rb-rail", "rb-y", "rg-hd", "rg-p", "rg-t", "roles", "rows", "sc-d", "sc-dw", "sc-l", "sc-pz", "sc-q", "sc-qi", "sc-s", "sc-sr", "sc-ss", "sc-svg", "sc-vp", "sk", "sk-g", "sl-a", "sl-bl", "sl-c", "sl-cta", "sl-cv", "sl-foot", "sl-g2", "sl-hc", "sl-ic", "sl-ico", "sl-il", "sl-int", "sl-n", "sl-no", "sl-nums", "sl-nv", "sl-r", "sl-rows", "sl-rv", "sl-sub", "sl-t", "sl-tabs", "sl-ts", "sl-v", "sq", "stat", "ta", "tabs", "tb-c", "tb-d", "tb-eng", "tb-ins", "tb-k", "tb-ln", "tb-p", "tb-s", "tb-tbl", "tb-you", "tch", "team", "tg-cell", "tg-foot", "tg-grid", "tg-h1", "tg-hero", "tg-hire", "tg-mark", "tg-mk", "tg-n", "tg-pill", "tg-sub", "tg-you", "tl", "tl-c", "tl-y", "tm-fl", "tm-h", "tm-h1", "tm-line", "tm-lp", "tm-p", "tm-row", "tm-sub", "toc", "tv", "tv-aw", "tv-cv", "tv-ld", "tv-lk", "tv-logo", "tv-mod", "tv-num", "tv-ok", "v", "vc-mk", "vc-n", "vc-s", "vc-sc", "vc-sp", "vc-st", "vc-tb", "vc-v", "vz-br", "vz-cap", "vz-case", "vz-desk", "vz-one", "vz-two", "vz-val", "w", "wd", "win", "win-b", "win-c", "xb", "xc", "xh", "xn", "xt", "xt2"]);
   const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
   /* building blocks */
@@ -7965,7 +8096,7 @@ section.ld-pin>.z-ipc{position:sticky}
         .map(x => '<div><span>' + x[0] + ' · ' + x[1] + '</span><p>' + x[2] + '</p></div>').join('') + '</div>', { id: 'values' });
 
     const lead = sec(tbk('Leadership', 'People who ran the desks.', 'Anaira’s leadership.', 'Our founders ran underwriting, claims and technology inside India’s insurers.') +
-      '<div class="ld">' + LEAD.map((l, i) => '<div class="ld-p' + (i ? '' : ' on') + '" data-l="' + i + '"><div class="ld-ph"><i class="ld-bg"></i><div class="ld-pic"><span>' + l[0] + '</span></div><small>Photo to come</small></div>' +
+      '<div class="ld">' + LEAD.map((l, i) => '<div class="ld-p' + (i ? '' : ' on') + '" data-l="' + i + '"><div class="ld-ph"><i class="ld-bg"></i><div class="ld-pic' + (PHOTO[l[0]] ? ' ld-img' : '') + '">' + (PHOTO[l[0]] ? '<img src="' + PHOTO[l[0]] + '" alt="' + esc(l[1]) + '" loading="lazy" decoding="async">' : '<span>' + l[0] + '</span>') + '</div>' + (PHOTO[l[0]] ? '' : '<small>Photo to come</small>') + '</div>' +
         '<div class="ld-t"><p class="ld-b">' + esc(l[3]) + '</p><div class="ld-nm"><b>' + esc(l[1]) + ', ' + esc(l[2]) + '</b><span>Before Anaira: ' + l[4].map(esc).join(' · ') + '</span></div></div></div>').join('') + '</div>' +
       '<div class="ld-tabs" role="tablist" aria-label="Leaders">' + LEAD.map((l, i) => '<button data-l="' + i + '" aria-pressed="' + (i ? 'false' : 'true') + '"><b>' + l[0] + '</b>' + esc(l[1]) + '</button>').join('') + '</div>');
 
@@ -8155,34 +8286,59 @@ section.ld-pin>.z-ipc{position:sticky}
     ['DM','Devang Mundhra','Co-founder & Platform CTO','lead eng','Before: Oracle · Lattice Engines · KredX'],
     ['VK','Vaibhav Kaushik','Product & strategy','lead prod','Before: Goldman Sachs · ACKO · Ola'],
     ['AD','Ayan De','Director','lead eng','Before: HDFC Life · Exide Life · SBI Life'],
-    ['+','Team member','Senior underwriter','ins',''],
-    ['+','Team member','Claims expert','ins',''],
-    ['+','Team member','ML engineer','eng',''],
-    ['+','Team member','Platform engineer','eng',''],
+    ['NB','Narayan Bhattacharjee','Group insurance','ins',''],
+    ['SM','S Mahesh','Insurance & underwriting','ins',''],
+    ['GS','Guna Sekhar Dora Kovvuru','Engineering','eng',''],
+    ['NW','Nikhil Wankhede','Platform engineering','eng',''],
+    ['GT','Gourav Tiwari','Senior software engineer','eng',''],
+    ['RS','Rup Sahani','Quality & releases','eng',''],
+    ['MS','Mihir Singh','QA engineer','eng',''],
     ['+','Team member','Product designer','prod',''],
     ['+','Team member','Product manager','prod',''],
-    ['+','Team member','Customer success','ops',''],
-    ['+','Team member','Finance & operations','ops','']
+    ['AP','Ann Paul','People & HR','ops','']
   ];
   const FILTERS = [['all','Everyone'],['lead','Leadership'],['ins','Insurance experts'],['eng','Engineering'],['prod','Product & design'],['ops','Operations']];
   const AREAS = ['Insurance and underwriting','Claims','Engineering','Product and design','Operations'];
-  const portrait = (ini, sm) => '<div class="pt' + (sm ? ' sm' : '') + '"><i class="pt-h"></i><i class="pt-b"></i>' + (ini && ini !== '+' ? '<span>' + ini + '</span>' : '<span class="pl">+</span>') + '</div>';
+  /* 29 Dec · founder photos (files in img/team/) */
+  const CUT = { SS: 'sanjeev-srinivasan', DM: 'devang-mundhra', VK: 'vaibhav-kaushik', AD: 'ayan-de', NB: 'narayan-bhattacharjee', SM: 's-mahesh', GS: 'guna-sekhar-dora-kovvuru', NW: 'nikhil-wankhede', GT: 'gourav-tiwari', RS: 'rup-sahani', MS: 'mihir-singh', AP: 'ann-paul' };
+  const cutSrc = k => CUT[k] ? 'img/team/cut/' + CUT[k] + '.webp' : '';
+  const PHOTO = { SS: 'img/team/sanjeev-srinivasan.jpg', DM: 'img/team/devang-mundhra.jpg', VK: 'img/team/vaibhav-kaushik.jpg', AD: 'img/team/ayan-de.jpg', NB: 'img/team/narayan-bhattacharjee.jpg', SM: 'img/team/s-mahesh.jpg', GS: 'img/team/guna-sekhar-dora-kovvuru.jpg', NW: 'img/team/nikhil-wankhede.jpg', GT: 'img/team/gourav-tiwari.jpg', RS: 'img/team/rup-sahani.jpg', MS: 'img/team/mihir-singh.jpg', AP: 'img/team/ann-paul.jpg' };
+  const portrait = (ini, sm) => PHOTO[ini] ? '<div class="pt pt-img' + (sm ? ' sm' : '') + '"><img src="' + PHOTO[ini] + '" alt="" loading="lazy" decoding="async"></div>' : '<div class="pt' + (sm ? ' sm' : '') + '"><i class="pt-h"></i><i class="pt-b"></i>' + (ini && ini !== '+' ? '<span>' + ini + '</span>' : '<span class="pl">+</span>') + '</div>';
   /* ===== Company pages (27 Dec) · ctruh Team, Values & culture (+ openings) and Partner with us, in the Anaira language. Copy is illustrative. ===== */
   const DEPTS = [['lead', 'Leadership'], ['ins', 'Insurance'], ['eng', 'Engineering'], ['prod', 'Product & design'], ['ops', 'Operations']];
   const QUOTE = 'Insurance is a promise kept one decision at a time. We build so the people who keep it can do their best work.';
   const tile = (cap, i) => '<figure class="cl-t" style="--i:' + i + '"><div class="cl-ph"><i></i><i></i><i></i></div><figcaption>' + esc(cap) + '<span>Photo to come</span></figcaption></figure>';
   const collage = caps => '<div class="cl">' + caps.map(tile).join('') + '</div>';
+  if (!window.__flw){ window.__flw = 1; document.addEventListener('click', e => { const b = e.target.closest('.z-fl-f, .z-fl-x'); if (!b) return; const c = b.closest('.z-fl-c'); if (!c) return;
+    if (b.classList.contains('z-fl-ln')) return; const on = b.classList.contains('z-fl-f'); c.classList.toggle('z-on', on); c.querySelector('.z-fl-f').setAttribute('aria-expanded', on ? 'true' : 'false');
+    setTimeout(() => { const t = c.querySelector(on ? '.z-fl-x' : '.z-fl-f'); if (t) t.focus({ preventScroll: true }); }, 60); });
+    document.addEventListener('click', e => { const a = e.target.closest('.z-fl-ln[aria-disabled="true"]'); if (a) e.preventDefault(); }); }
   function team(){
-    const row = [4, 1, 0, 2, 3, 5, 6].map((k, i) => { const p = PEOPLE[k]; return '<div class="tm-p' + (i === 3 ? ' big' : '') + '" style="--i:' + i + '">' + portrait(p[0]) + '<b>' + esc(p[1] === 'Team member' ? p[2] : p[1]) + '<em>' + esc(p[1] === 'Team member' ? 'Team member' : p[2]) + '</em></b></div>'; }).join('');
+    const FOCUS = ['Insurance operations and growth', 'Enterprise data and AI platforms', 'Insurance products and strategy', 'Insurance technology: issuance, servicing and claims'];
+    const LIN = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21h-4z"></path></svg>', ROT = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>';
+    const row = LEAD.map((l, i) => '<article class="fl-c" style="--i:' + i + '">' +
+      '<div class="fl-in">' +
+      '<button type="button" class="fl-f" aria-expanded="false" aria-controls="fl-b' + i + '" aria-label="' + esc(l[1]) + ', ' + esc(l[2]) + '. Show details">' +
+        '<span class="fl-ph">' + portrait(l[0]) + (PHOTO[l[0]] ? '' : '<small>Photo to come</small>') + '</span>' +
+        '<span class="fl-nm"><b>' + esc(l[1]) + '</b><span>' + esc(l[2]) + '</span></span>' +
+        '</button>' +
+      '<div class="fl-b" id="fl-b' + i + '" role="group" aria-label="' + esc(l[1]) + '">' +
+        '<div class="fl-hd"><b>' + esc(l[1]) + '</b><span>' + esc(l[2]) + '</span></div>' +
+        '<small class="fl-k">Before Anaira</small><ul class="fl-li">' + l[4].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
+        '<small class="fl-k">Focus</small><p class="fl-fo">' + esc(FOCUS[i]) + '</p>' +
+        '<div class="fl-ft"><a class="fl-ln" href="#" data-todo="add LinkedIn URL" aria-disabled="true">' + LIN + 'LinkedIn<em>link to come</em></a>' +
+        '<button type="button" class="fl-x" aria-label="Back to photo">' + ROT + 'Back</button></div>' +
+      '</div></div></article>').join('');
     const hero = '<section class="ips tm-h" id="top"><div class="ipc pad xc">' + crumb([['About us', '/about'], ['Team']]) +
       '<h1 class="tm-h1">Behind every expert decision<br>is a <em>great team</em>.</h1><p class="ab-p tm-sub">Insurance people and technology people, at one table.</p>' +
-      '<div class="tm-row" aria-label="Some of the team">' + row + '</div></div></section>';
-    const photos = sec(collage(['Underwriting review', 'Launch day', 'Team offsite', 'All hands', 'Claims desk', 'Founders']));
+      (() => { const L = ['GS', 'GT', 'AP', 'NB', 'NW', 'MS', 'RS'], c = 3; return '<div class="tm-line sl-bl" aria-label="Some of the team">' + L.map((k, i) => { const p = PEOPLE.find(x => x[0] === k) || ['', '', '']; return '<figure class="tm-lp' + (i === c ? ' big' : '') + '" style="--i:' + i + ';z-index:' + (10 - Math.abs(i - c)) + '" tabindex="0"><img src="' + cutSrc(k) + '" alt="' + esc(p[1]) + ', ' + esc(p[2]) + '" decoding="async"><figcaption><b>' + esc(p[1]) + '</b><span>' + esc(p[2]) + '</span></figcaption></figure>'; }).join('') + '</div>'; })() + '</div></section>';
+    const SHOTS = [['Team offsite', 'Sep 2026', 'img/team/offsite-sep-2026.jpg', '50% 55%'], ['Game night', 'Nov 2026', 'img/team/game-night-nov-2026.jpg', '50% 62%'], ['Celebrating together', 'At the office', 'img/team/office-celebration.jpg', '58% 45%']];
+    const photos = sec('<div class="cl cl-p">' + SHOTS.map((p, i) => '<figure class="cl-t" style="--i:' + i + '"><img class="cl-img" src="' + p[2] + '" alt="' + esc(p[0]) + ', the Anaira team" loading="lazy" decoding="async" style="object-position:' + p[3] + '"><figcaption>' + esc(p[0]) + '<span>' + esc(p[1]) + '</span></figcaption></figure>').join('') + '</div>');
     const groups = DEPTS.map(d => {
       const ppl = PEOPLE.filter(p => p[3].split(' ')[0] === d[0]);
       return '<div class="mc-g" id="depn-' + d[0] + '" data-d="' + d[0] + '"><h3>' + d[1] + '</h3><div class="mc-grid">' + ppl.map((p, i) => {
         const named = p[1] !== 'Team member', ceo = d[0] === 'lead' && i === 0;
-        return '<article class="mc-c' + (ceo ? ' w' : '') + '">' + '<div class="mc-ph">' + portrait(p[0]) + '<div class="mc-n"><b>' + esc(named ? p[1] : p[2]) + '</b><span>' + esc(named ? p[2] : 'Name and photo to come') + '</span></div></div>' +
+        return '<article class="mc-c' + (ceo ? ' w' : '') + '">' + '<div class="mc-fig"><div class="mc-ph' + (CUT[p[0]] ? ' mc-cut' : '') + '">' + (CUT[p[0]] ? '<img class="mc-img" src="' + cutSrc(p[0]) + '" alt="" loading="lazy" decoding="async">' : portrait(p[0])) + '</div><div class="mc-n"><b>' + esc(named ? p[1] : p[2]) + '</b><span>' + esc(named ? p[2] : 'Name and photo to come') + '</span></div></div>' +
           (ceo ? '<blockquote><small>' + esc(p[2]) + '</small><p>“' + esc(QUOTE) + '”</p></blockquote>' : '') + '</article>';
       }).join('') + '</div></div>';
     }).join('');
