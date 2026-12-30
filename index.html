@@ -8373,7 +8373,7 @@ section.ld-pin>.z-ipc{position:sticky}
     const hero = '<section class="ips pn-hero" id="top"><div class="ipc pad xc">' + crumb([['About us', '/about'], ['Partner with us']]) +
       '<h1 class="tm-h1">Build better insurance. <em>Together.</em></h1><p class="ab-p tm-sub">Join the Anaira partner network and bring expert-checked AI to the insurers you serve, without building it yourself.</p>' +
       '<div class="ip-btns"><button type="button" class="ip-btn p ab-b" data-go="ways">See how to partner</button></div>' +
-      '<div class="pn-orb" aria-hidden="true">' + rays(48) + '<span class="pn-r r1"></span><span class="pn-r r2"></span><span class="pn-r r3"></span><span class="pn-r r4"></span><div class="pn-c">' + MARK(18, 'pn-mk') + '</div>' +
+      '<div class="pn-orb" aria-hidden="true">' + rays(48) + '<span class="pn-r r1"></span><span class="pn-r r2"></span><span class="pn-r r3"></span><span class="pn-r r4"></span><div class="pn-c">' + '<svg class="pn-mk" viewBox="0 -8 250 260" width="44" height="46"><use href="#nvMark"/></svg>' + '</div>' +
       tags.map((t, i) => '<span class="pn-tag" style="left:' + t[1] + '%;top:' + t[2] + '%;--i:' + i + '"><i></i>' + t[0] + '</span>').join('') + '</div></div></section>';
     const who = sec('<h2 class="ab-h2">Who should partner?</h2><div class="pw-tabs" role="tablist">' + PTYPES.map((p, i) => '<button role="tab" data-i="' + i + '" aria-selected="' + (i ? 'false' : 'true') + '">' + p[0] + '</button>').join('') + '</div>' +
       '<div class="pw">' + PTYPES.map((p, i) => '<div class="pw-p' + (i ? '' : ' on') + '" data-i="' + i + '"><div class="pw-t"><h3>' + p[0] + '</h3><p>' + esc(p[2]) + '</p></div><div class="pw-v">' + iso(p[1]) + '</div></div>').join('') + '</div>');
