@@ -2,6 +2,8 @@
 
 Framer is the source of truth for the website. https://anaira-website.vercel.app shows the Framer preview (branch "revamp 2027") through the rewrites in `vercel.json`, so it always matches Framer. There is nothing to copy or deploy here after a Framer change: publish the Framer branch preview and refresh.
 
+**Final version for launch:** Framer version `4a0b0056f`, branch "revamp 2027", saved on 31 December 2026. 27 pages, for desktop, tablet and phone. It is not on www.anaira.ai yet. Later changes in Framer show on the Vercel link without a new commit.
+
 `prototype.html` (at `/prototype`) is the earlier single-file prototype, frozen on 31 December 2026. It is kept for reference and no longer updated.
 
 The site is not indexed by search engines from here. The live site is www.anaira.ai.
