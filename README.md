@@ -1,10 +1,15 @@
 # Anaira Website
 
-`index.html` is the single-file Anaira site: the homepage plus inner pages on hash routes (`#/about`, `#/team`, `#/values`, `#/products/<name>`, `#/solutions`, `#/contact`, the legal pages) and Careers (`#/values?s=openings`, `#/careers/<role>`, `#/careers/apply`).
+Framer is the source of truth for the website. https://anaira-website.vercel.app shows the Framer preview (branch "revamp 2027") through the rewrites in `vercel.json`, so it always matches Framer. There is nothing to copy or deploy here after a Framer change: publish the Framer branch preview and refresh.
 
-Open `index.html` in a browser to preview it. There is no build step. Without the API, Careers shows the built-in list of roles and the apply form doesn't send anything.
+`prototype.html` (at `/prototype`) is the earlier single-file prototype, frozen on 31 December 2026. It is kept for reference and no longer updated.
 
-## Careers backend (Vercel)
+The site is not indexed by search engines from here. The live site is www.anaira.ai.
+
+## Careers backend of the old prototype (Vercel)
+
+Only `/prototype` uses this. On the website, job applications go through the Framer form.
+
 
 | Path | What it does |
 |---|---|
